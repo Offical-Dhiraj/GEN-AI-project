@@ -1,0 +1,70 @@
+main {
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .form-container {
+        width: 100%;
+        max-width: 400px;
+        padding: 2rem;
+        border-radius: 0.75rem;
+        box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+        h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+    }
+
+    .input-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        margin-bottom: 1.2rem;
+    }
+
+    .input-group label {
+        font-size: 0.85rem;
+        font-weight: 500;
+        color: #e5e7eb;
+    }
+
+    .input-group input {
+        padding: 0.75rem 1rem;
+        border-radius: 0.8rem;
+        border: 1px solid transparent;
+        outline: none;
+        background: rgba(255, 255, 255, 0.12);
+        color: white;
+        font-size: 0.95rem;
+        transition: all 0.25s ease;
+    }
+
+    .input-group input::placeholder {
+        color: #cbd5f5;
+        font-size: 0.9rem;
+    }
+
+    .input-group input:focus {
+        border: 1px solid #6366f1;
+        background: rgba(255, 255, 255, 0.18);
+        box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+    }
+
+    .input-group input:hover {
+        background: rgba(255, 255, 255, 0.16);
+    }
+
+    .input-group.error input {
+        border: 1px solid #ef4444;
+        box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2);
+    }
+
+    .input-group.error label {
+        color: #ef4444;
+    }
+}
